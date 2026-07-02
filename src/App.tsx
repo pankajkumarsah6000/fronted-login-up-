@@ -3,6 +3,8 @@ import Signup from './Signup';
 import Login from './Login';
 import Dashboard from './Dashboard';
 
+const API_URL = "https://logingpagebackend.onrender.com/pages";
+
 export default function App() {
   return (
     <Router>
